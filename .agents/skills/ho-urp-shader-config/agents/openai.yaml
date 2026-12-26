@@ -1,0 +1,4 @@
+interface:
+  display_name: "HoURP Shader 配置"
+  short_description: "核对不同平台的灯光预算、雾编译策略和 C# 与 HLSL 的生成结果。"
+  default_prompt: "使用 $ho-urp-shader-config 核对当前项目移动端的 Shader 灯光预算，确认生成头与管线使用的值一致。"

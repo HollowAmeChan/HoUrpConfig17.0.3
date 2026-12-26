@@ -1,24 +1,11 @@
 # Ho Universal Render Pipeline Config 17.0.3
 
-Ho 渲染体系的 URP Shader 配置包，与 HoUrp17.3.0 配套使用。
+HoURP 的编译期配置包。`ShaderOptions` 与生成的 HLSL 共同决定三档可见附加灯光预算和雾关键字策略。当前默认值为 **16 / 32 / 256**，雾使用 `multi_compile_fog`。
 
-## 功能
+与 [HoURP 17.3.0](https://github.com/HollowAmeChan/HoUrp17.3.0) 配套时，先从 [Releases](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/releases) 安装本包，再安装管线。包 ID 为 `com.unity.render-pipelines.universal-config`，依赖 SRP Core 17.3.0。
 
-- **灯光上限配置**：定义低端移动、移动 / WebGPU 与桌面平台的最大可见灯光数。
-- **雾计算配置**：控制雾关键字是否采用动态分支。
-- **跨语言配置同步**：由 C# 配置源生成 HLSL 常量，供 URP 运行时与 Shader 共用。
+- [使用手册](Documentation~/index.md) · 平台分档、Forward+ 缓冲、雾变体与生成命令
+- [研发索引](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/blob/main/docs/README.md) · 消费端、回归检查与发布记录
+- [维护技能](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/blob/main/.agents/skills/ho-urp-shader-config/SKILL.md) · 核对 C#、生成头和实际管线的一致性
 
-配置源见 [ShaderConfig.cs](Runtime/ShaderConfig.cs)。
-
-## Ho 渲染体系相关仓库
-
-| 仓库 | 用途 |
-| --- | --- |
-| [HoUrp17.3.0](https://github.com/HollowAmeChan/HoUrp17.3.0) | URP 渲染基座 |
-| [lilToon-URP-Extensions](https://github.com/HollowAmeChan/lilToon-URP-Extensions) | 光照、阴影、反射与后处理扩展 |
-| HoShader | 下一代材质底座，项目正在迁移，仓库目前为私有 |
-| [HoUnityTools](https://github.com/HollowAmeChan/HoUnityTools) | 角色、动画与创作工具 |
-
-## 日期版本与安装包
-
-推送默认分支后自动发布日期版本（`YYYYMMDD-HHMMSS`）与 Unity 安装包；在 GitHub Releases 下载 `.tgz`，通过 Package Manager 从 tarball 安装。版本对齐、手动发布与安装说明见 [发布说明](.github/RELEASING.md)。
+基于 Unity Technologies 的 Universal Render Pipeline Configuration Package 维护。上游归属及许可见 [LICENSE.md](LICENSE.md)。
