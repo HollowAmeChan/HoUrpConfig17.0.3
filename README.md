@@ -8,4 +8,6 @@ HoURP 的编译期配置包。`ShaderOptions` 与生成的 HLSL 共同决定三�
 - [研发索引](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/blob/main/docs/README.md) · 消费端、回归检查与发布记录
 - [维护技能](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/blob/main/.agents/skills/ho-urp-shader-config/SKILL.md) · 核对 C#、生成头和实际管线的一致性
 
+**[下载 AI 技能](https://github.com/HollowAmeChan/HoUrpConfig17.0.3/releases/latest)**　解压同页的 `HoUrpConfig17.0.3-Skills-v*.zip`，将 `ho-urp-shader-config` 文件夹复制到项目根目录的 `.agents/skills/`。
+
 基于 Unity Technologies 的 Universal Render Pipeline Configuration Package 维护。上游归属及许可见 [LICENSE.md](LICENSE.md)。
